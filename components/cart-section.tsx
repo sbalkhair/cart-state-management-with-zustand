@@ -24,7 +24,7 @@ const CartSection = () => {
             </span>
           </div>
         </div>
-        {products.length === 0 && <p className='text-center text-muted-foreground italic'>You cart empty!</p>}
+        {products.length === 0 && <p className='text-center text-muted-foreground italic'>Your cart empty!</p>}
         {products.length > 0 && (
           <Button variant={"destructive"} className='w-full' onClick={handleClearCart}>
             <Trash2 />

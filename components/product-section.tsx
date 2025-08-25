@@ -36,7 +36,7 @@ const products: Product[] = [
 const ProductSection = () => {
   return (
     <div className='col-span-9 p-3 space-y-5 bg-slate-50'>
-      <h1 className='font-bold text-4xl text-center bg-black text-white p-3'>Test Make shopping card</h1>
+      <h1 className='font-bold text-4xl text-center bg-black text-white p-3'>Test Make shopping cart</h1>
       <div className='grid grid-cols-1 md:grid-cols-3 gap-2'>
         {products.map((product) => (
           <ProductItem key={product.id} product={product} />
